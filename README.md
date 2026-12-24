@@ -25,7 +25,7 @@ The labs in 4 and 5 run on a laptop CPU in a couple of minutes.
 
 ## Credits
 
-Some pages come from other people's open material, with the layout changed and most outputs left out:
+Some pages come from other people's open material, with the layout changed and some outputs left out:
 
 - PDF 1: [PyTorch tutorials](https://github.com/pytorch/tutorials), BSD 3-Clause.
 - PDF 2: lecture notebooks from [Neural Networks: Zero to Hero](https://github.com/karpathy/nn-zero-to-hero) by Andrej Karpathy, MIT.
